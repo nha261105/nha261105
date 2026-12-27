@@ -1,3 +1,8 @@
+Icon credits for stack.svg:
+- Most icons: tandpfun/skill-icons (https://github.com/tandpfun/skill-icons), MIT License, text below.
+- Claude and Claude Code marks: Simple Icons (https://simpleicons.org), CC0 1.0. Trademarks belong to their owners.
+- Orca mark: from stablyai/orca (https://github.com/stablyai/orca), MIT License, Copyright (c) 2026 Lovecast Inc.
+
 Icons in stack.svg come from tandpfun/skill-icons (https://github.com/tandpfun/skill-icons).
 
 MIT License
