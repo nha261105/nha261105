@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.svg" alt="$ whoami: Nguyen Hoang Anh (Ryan). $ cat path.txt: Software Engineer, on the way to AI Engineer. $ ls ~/focus: system-design, llm-apps, ai-agents" width="100%">
+<img src="./assets/header.svg" alt="$ whoami: Nguyen Hoang Anh (Ryan). $ cat path.txt: Software Engineer. $ ls ~/focus: system-design, llm-apps, ai-agents" width="100%">
 
 <img src="./assets/focus.svg" alt="System design, LLM apps and human-gated AI agents" width="100%">
 
